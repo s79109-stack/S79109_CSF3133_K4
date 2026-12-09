@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Error List from Given Code:
+    Error 1 (Line 8): Banner position was static. Changed to relative.
+    Error 2 (Line 11): Incorrect transform value. Changed 50% to -50%.
+    Error 3 (Line 12): Invalid rgba value. Added alpha value 0.5.
+    Error 4 (Line 39): Incorrect class name "slides". Changed to "slide".
+    Error 5 (Line 44): Incorrect slide index condition.
+    Error 6 (Line 45): Incorrect slide array indexing.
+    Error 7 (Line 50): Incorrect button ID capitalization. Changed "Join" to "join".
+    Error 8 (Line 53): Incorrect progress bar selection. Added ID "bar".
+    Error 9 (Line 58): FAQ selected only one content panel.
+    Error 10 (Line 60-65): FAQ toggle only worked for one question.
+    Error 11: Progress bar did not have a percentage display or reset function.
+    Error 12: Join button was not disabled when registration reached 100%.
+    Error 13: Only one FAQ question was provided. Added two more questions.
+    -->
+
+    <!-- Vertical Side Navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+
+        <a href="#banner">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Page Content -->
+    <main>
+
+        <!-- Banner Section -->
+        <section id="banner" class="banner">
+
+            <img src="banner.jpg" alt="Students cleaning the beach">
+
+            <h1 class="banner-text">
+                EcoKampus Volunteer Day
+            </h1>
+
+        </section>
+
+        <!-- Automatic Slideshow -->
+        <section id="activities">
+
+            <h2>Volunteer Activities</h2>
+
+            <div class="slide">
+                <img src="photo1.jpg" alt="Beach clean-up">
+                <h3>Beach Clean-up</h3>
+            </div>
+
+            <div class="slide">
+                <img src="photo2.jpg" alt="Tree planting">
+                <h3>Tree Planting</h3>
+            </div>
+
+            <div class="slide">
+                <img src="photo3.jpg" alt="Recycling booth">
+                <h3>Recycling Booth</h3>
+            </div>
+
+        </section>
+
+        <!-- Volunteer Registration Progress -->
+        <section id="registration">
+
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+
+                <div class="progress-bar" id="bar"></div>
+
+            </div>
+
+            <p id="percentage">0%</p>
+
+            <button id="join">Join as Volunteer</button>
+
+            <button id="reset">Reset</button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+
+                <button class="collapsible">
+                    Who can join?
+                </button>
+
+                <div class="content">
+                    <p>
+                        All UMT students and staff are welcome.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="collapsible">
+                    What should I bring?
+                </button>
+
+                <div class="content">
+                    <p>
+                        Volunteers should bring water bottles,
+                        comfortable clothes and suitable shoes.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="collapsible">
+                    Is there any registration fee?
+                </button>
+
+                <div class="content">
+                    <p>
+                        No. Registration is completely free.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

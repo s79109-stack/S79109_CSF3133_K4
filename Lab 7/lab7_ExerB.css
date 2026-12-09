@@ -1,0 +1,317 @@
+
+/* General Page Settings */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Fixed Vertical Side Navigation */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #17251d;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: #4caf50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Navigation Hover Effect */
+.sidebar a:hover {
+    background-color: #4caf50;
+    padding-left: 30px;
+}
+
+/* Main Content */
+main {
+    margin-left: 200px;
+}
+
+/* Banner Image */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Transparent Banner Text */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.banner-text h1 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.banner-text p {
+    font-size: 20px;
+}
+
+/* About Section */
+.about {
+    padding: 50px 30px;
+    text-align: center;
+    background-color: white;
+    line-height: 1.8;
+}
+
+.about h2,
+.coach h2,
+.join h2 {
+    color: #287a43;
+}
+
+/* Coach Section */
+.coach {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #e8f5e9;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    background-color: white;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Round Coach Image */
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-card h3 {
+    color: #287a43;
+}
+
+.profile-card h4 {
+    color: #666;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+/* Social Media Links */
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #287a43;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.social-links a:hover {
+    background-color: #17251d;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contact-btn:hover {
+    background-color: #287a43;
+}
+
+/* Join Section Background Image */
+.join {
+    padding: 50px 20px;
+    background-image: url("gym.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Registration Form Container */
+.form-container {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 12px;
+}
+
+.form-container h2,
+.form-container > p {
+    text-align: center;
+}
+
+/* Progress Bar Container */
+.progress-container {
+    width: 100%;
+    height: 20px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    transition: width 0.3s;
+}
+
+/* Form Labels */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Form Inputs and Select */
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Submit Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #287a43;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #17251d;
+}
+
+/* Progress Completion Message */
+#progressMessage {
+    color: #287a43;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #17251d;
+    color: white;
+}
+
+/* Responsive Design for Screens Below 768px */
+@media screen and (max-width: 767px) {
+
+    /* Navigation becomes horizontal */
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .sidebar h2 {
+        margin: 10px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    /* Remove main content offset */
+    main {
+        margin-left: 0;
+    }
+
+    /* Reduce banner height */
+    .banner {
+        height: 250px;
+    }
+
+    .banner-text h1 {
+        font-size: 25px;
+    }
+
+    .banner-text p {
+        font-size: 15px;
+    }
+
+    /* Make form readable on small screens */
+    .join {
+        padding: 20px 10px;
+    }
+
+    .form-container {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+
+    .social-links a {
+        margin: 3px;
+    }
+
+}
